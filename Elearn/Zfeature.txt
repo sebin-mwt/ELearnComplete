@@ -1,0 +1,138 @@
+Working of the project  -->
+
+1) A user can register 
+2) Registered User can login
+3) logged in User can see the courses
+4) instructor can add the course to the cart
+5) student can pay th	e amount to buy course
+6) If the course is free no payment is required
+7) Brought courses can see in the MyCourse section
+8) logout button to logout
+
+To start,
+	1) first create the tables
+	2) create endpoints to add the data
+	3) create endpoint to fetch the data from db
+	4) workon the login logout
+	5) implement the jwt
+	6) 
+
+
+Tables needed for the elearn   --->
+
+	-> For User 
+	-> For Category
+	-> For Courses
+		--> moodules
+			--> chapters
+	-> For Cart
+	-> For Payment 
+	-> 
+
+
+
+Table Attributes --
+
+   User Table
+	
+	1. id
+	2. name
+	3. role(admin,instructor,student)
+	4. email
+	5. password
+	6. created_at
+	7. 
+
+  Course Table 
+	
+	1. course_id 
+	2. course_name 
+	3. price 
+	4. course_desc 
+	5. instructor (Foreign Key-User)
+	6. course_img
+	7. category(foreign_key	)
+ 	8. 
+
+  Module Table 
+	
+	1. mod_id 
+	2. module_name 
+	3. module_desc 
+	4. course (Foreign key -course)
+	5. 
+
+  Chapter Table
+
+	1. chap_id 
+	2. chap_name 
+	3. chap_desc 
+	4. url_link 
+	5. module_id (Foreign key - modules) 
+
+  Cart Table
+
+	1. id
+	2. course (Foreign Key- Course) 
+	3. user_id (foreign key -user)
+	4. created_at 
+
+
+  Payment Table
+
+	1. id 
+	2. payment_id	
+	3. created_at 
+	4. user_id (foreignkey - user)
+	5. amount
+	6. 
+
+  Enrollemnt table
+	
+	1. id
+	2. user_id(foreignkey -  user table)
+	3. course_id(foreignkey - courses)
+	4. payment_id (foreignkey - payment table)
+	5. enrolled_at
+
+
+
+
+
+------E Lib
+
+user --> login--> see listed books --> read book
+
+author --> login  --> See there own books --> add new book
+
+admin --> login --> manage books, read books
+
+
+
+to implement
+	
+	registration with role and name  -- ✓
+	password hash and store in db  -- ✓
+	
+	login the user 
+	return the user with access token
+
+	author can create a book, add pdf file
+	author car delete it
+
+	user can view the book
+	
+	admin can do all things
+
+
+
+
+---------Ecommerce ----------
+
+	1) User 
+	2) Category --> Product
+	3) cart
+	4) order 
+	5) delivery
+	6)
+	
